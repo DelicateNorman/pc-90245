@@ -1,0 +1,6 @@
+sector probabilities 6800 run identities 700 wrong sign detected 700
+triangular slices, nonzero masks 4864 with frozen walls of shorter age 3204 false uniform age violated 50
+Kraus sign frames 144 mean and variance pass; one fixed frame differs in all 9 tests
+two-location inverse and convexity: 15 orbits, 16 patterns each; dropping inverse always detected
+counterexample to transferring the convexity bound past conditioning: gap > 0.88 bit
+postselected suffix outcomes 18 both parities, entangled side input present
